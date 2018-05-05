@@ -4,6 +4,7 @@ _Have you ever been stuck in an airport because your flight was delayed or cance
 
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/delayed-flight-compensation-741863.jpg" alt="Flight Delayed" width="500" height="250">
 
+**With the built model we can predict with an accuracy of 92% with required data**
 ***
 ### Description of Data:
 Flight arrival, departure timings of US commercial Airlines for 2008 and 2007 have been used in this analysis. This data contains 19 Airline carriers information.
