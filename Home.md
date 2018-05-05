@@ -1,5 +1,6 @@
 # Airlines delay is predictable
 
+![](IGT_assignment/delayed-flight-compensation-741863.jpg)
 
 Technologies used:
 GCP Datalabs 
