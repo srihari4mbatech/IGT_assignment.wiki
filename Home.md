@@ -37,3 +37,5 @@ This data set is available for public download from
 
 
   * Best performing airline carrier [Hawaiian Airlines](https://newsroom.hawaiianairlines.com/releases/hawaiian-airlines-is-most-punctual-airline-in-the-u-s-for-september) with 5% delays crossing more than UCL and LCL of statics calculated.
+
+Workings of this section are available on the jupyter notebook [IGT- Q1-Q3](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_Data_Analysis-Updated.ipynb)
