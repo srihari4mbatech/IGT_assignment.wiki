@@ -19,8 +19,10 @@ Step by Step Approach to this problem:
      Used bash command "Wget" to load data to local hard disk.
 * Load data of 2007 & 2008 to Pandas Dataframe 
 
-## Problem Situation: Stuck in an airport, would like to know the details of carriers and performance for better judgement.
-### Solving Questions:
+
+***
+
+
 
 
 
