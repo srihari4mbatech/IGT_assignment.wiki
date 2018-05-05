@@ -19,6 +19,7 @@ This data set is available for public download from
     * 2 N1 High Memory Core processors with 13 GB RAM
     * 70 GB Hard Disk
   * GCP Datalabs environment to connect jupyter notebook to run on Virtual Machine
+  * Machine Learning algorithm **DNNRegressor**
 
 ### Step by Step Approach to this problem:
   * Download files for 2008 & 2007 to hard disk of virtual machine of data labs: 
