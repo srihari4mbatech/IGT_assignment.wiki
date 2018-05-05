@@ -4,10 +4,16 @@ _Have you ever been stuck in an airport because your flight was delayed or cance
 
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/delayed-flight-compensation-741863.jpg" alt="Flight Delayed" width="500" height="250">
 
-
-Technologies used:
 ***
-GCP Datalabs 
+Description of Data:
+
+Description of Technology Stack:
+..* Python with Pandas, Scipy, Numpy, Matplotlib and TensorFlow
+..* Jupyter notebook
+..* Google Cloud Platform VirtualMachine with below configuration:
+....* 2 N1 High Memory Core processors with 13 GB RAM
+....* 70 GB Hard Disk
+..* GCP Datalabs environment to connect jupyter notebook to run on Virtual Machine
 
 Step by Step Approach to this problem:
 * Starting a datalab library configuration:
