@@ -1,9 +1,9 @@
 # Do Airline delay is predictable?
 
+_Have you ever been stuck in an airport because your flight was delayed or cancelled and wondered if you could have predicted it if you'd had more data? This is your chance to find out._
+
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/delayed-flight-compensation-741863.jpg" alt="Flight Delayed" width="500" height="250">
 
-
-_Have you ever been stuck in an airport because your flight was delayed or cancelled and wondered if you could have predicted it if you'd had more data? This is your chance to find out._
 
 Technologies used:
 ***
