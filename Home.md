@@ -5,9 +5,11 @@ _Have you ever been stuck in an airport because your flight was delayed or cance
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/delayed-flight-compensation-741863.jpg" alt="Flight Delayed" width="500" height="250">
 
 ***
-Description of Data:
+### Description of Data:
 
-Description of Technology Stack:
+
+
+### Description of Technology Stack:
   * Python with Pandas, Scipy, Numpy, Matplotlib and TensorFlow
   * Jupyter notebook
   * Google Cloud Platform VirtualMachine with below configuration:
@@ -15,15 +17,11 @@ Description of Technology Stack:
     * 70 GB Hard Disk
   * GCP Datalabs environment to connect jupyter notebook to run on Virtual Machine
 
-Step by Step Approach to this problem:
-* Starting a datalab library configuration:
-     1. Number of processors- 2; RAM Memory 13 GB 
-     2. SSD size 70 GB
-     4. Datalabs (Google name of Jupyter notebooks)
-     5. At the end automate the total process by prepare flask based api and running it on GCP platform.
-* Download files for 2008 & 2007 to hard disk of virtual machine of data labs: 
+### Step by Step Approach to this problem:
+  * Download files for 2008 & 2007 to hard disk of virtual machine of data labs: 
      Used bash command "Wget" to load data to local hard disk.
-* Load data of 2007 & 2008 to Pandas Dataframe 
+  * Load data of 2007 & 2008 to Pandas Dataframe 
+
 
 
 ***
