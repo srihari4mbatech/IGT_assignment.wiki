@@ -1,4 +1,4 @@
-Welcome to the IGT_assignment wiki!
+# Welcome to the IGT_assignment wiki!
 
 Technologies used:
 GCP Datalabs 
@@ -12,7 +12,9 @@ Step by Step Approach to this problem:
 * Download files for 2008 & 2007 to hard disk of virtual machine of data labs: 
      Used bash command "Wget" to load data to local hard disk.
 * Load data of 2007 & 2008 to Pandas Dataframe 
-* 
+
+## Problem Situation: Stuck in an airport, would like to know the details of carriers and performance for better judgement.
+### Solving Questions:
 
 
 
