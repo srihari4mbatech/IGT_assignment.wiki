@@ -1,6 +1,6 @@
 # Airlines delay is predictable
 
-![](https://github.com/srihari4mbatech/IGT_assignment/blob/master/delayed-flight-compensation-741863.jpg = 250x250)
+<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/delayed-flight-compensation-741863.jpg" alt="Flight Delayed" width="250" height="250">
 
 Technologies used:
 GCP Datalabs 
