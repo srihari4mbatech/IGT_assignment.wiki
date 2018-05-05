@@ -10,7 +10,7 @@ _Have you ever been stuck in an airport because your flight was delayed or cance
 Flight arrival, departure timings of US commercial Airlines for 2008 and 2007 have been used in this analysis. This data contains 19 Airline carriers information.
 
 This data set is available for public download from 
-[web page](http://stat-computing.org/dataexpo/2009/the-data.html). And size of total data for 2007 and 2008 is around 1.1GB. 
+[web page](http://stat-computing.org/dataexpo/2009/the-data.html). Size of total data is around 1.1GB for 2007 and 2008 and number of features in the dataset are 29.
 
 
 ### Description of Technology Stack:
