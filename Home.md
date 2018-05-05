@@ -1,6 +1,6 @@
 # Airlines delay is predictable
 
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjp_PGXk-_aAhUDs48KHSsDBjUQjRx6BAgBEAU&url=https%3A%2F%2Fwww.thenational.ae%2Fuae%2Felderly-passenger-restrained-by-cabin-crew-on-emirates-flight-to-chicago-1.698620&psig=AOvVaw3zn-KtLDc5y8Mv8RTBw_P2&ust=1525629569647655)
+
 Technologies used:
 GCP Datalabs 
 
