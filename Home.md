@@ -76,6 +76,7 @@ Bar chart of percentages for all the carriers is
 
 ***
   Q5. Create a model to predict flight delays?
+
    * We have to prepare two models one to predict Departure Delay and Arrival Delay. And these models will depend on models build for predicting Carrier Delay, Weather delay, NAS Delay, Security Delay and Late AirCraft Delay. However, I would like to pick one prediction problem, i.e, predicting departure delay and start working as proof of Concept.
    
    * Since we have target parameter its a supervised ML problem and target parameter is continuous numerical value, this belongs to regression problem.
@@ -105,15 +106,19 @@ Bar chart of percentages for all the carriers is
         * Hidden layers as 10,30,30,30,10.
         * Number of steps used in training the model are 2000.
    
-   * Calculated Model accuracy score/ r2_score using scikitlearn library are
+   * Calculated Model accuracy score/ r2_score using scikitlearn library are 
 
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Test_train_results.png">
 
    Q6. How well does weather predict plane delays?
 
-       The correlation coefficient between weather delay and Departure delay is ~ 0.276. Which is third highly correlated parameter with Departure Delay. However, I have generated random data for WeatherDelay, to check do predicted delay from model will show how much of correlation. However, when all other parameters/features are kept constant the resulted delay due only Weather Delay is very high and its correlation is 0.96.
+    * The correlation coefficient between weather delay and Departure delay is ~ 0.276. Which is third highly correlated     
+      parameter with Departure Delay. However, I have generated random data for WeatherDelay, to check do predicted delay 
+      from model will show how much of correlation. However, when all other parameters/features are kept constant the 
+      resulted delay due only Weather Delay is very high and its correlation is 0.96.
    
-       Since the generated model doesn't provide direct coefficients between target value and feature like f(x)= x1+x2+x3. We can observe the influence of weatherdelay by generating predicted values. 
+       Since the generated model doesn't provide direct coefficients between target value and feature like f(x)= x1+x2+x3.    
+       We can observe the influence of weatherdelay by generating predicted values. 
 
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Wealtherdelayipact.png">
 
