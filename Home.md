@@ -83,14 +83,27 @@ Bar chart of percentages for all the carriers is
    * I have considered limited features, without running any feature importance checking algorithm (like Decision Trees and random forest Algorithms) as POC of model 'CRSDepTime','CRSArrTime','UniqueCarrier','AirTime','Diverted','CarrierDelay',
 'WeatherDelay','NASDelay','SecurityDelay','LateAircraftDelay','Month','DayOfWeek'. 
 
+   * From 2008 data 
+       * Cancelled flights information have been removed.
+       * Rows which doesn't have DepDelay information also removed.
+
+   
+   * For this processed data calculated correlation values:
+
    **Correlation among features and with target parameter**
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Correlation.png" alt='Correlation matrix'>
 
-   **Correlation matrix for the features considered"
+   **Correlation matrix for the features considered**
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Correlation_matri.png">
+  
+   * Split the data as train test data using train_test_split of scikitlearn 
 
    * I have used DNNRegressor algorithm from Tensor flow library to prepare a predictive model using machine learning approaches. Using TensorFlow minimises time of removing outliers, scaling of features. 
 
    * I have used optimiser called ProximityAdaGradOptimizer with learning rate as 0.05, l1_regularisation as 0.01. And hidden layers as 10,30,30,30,10.
+
+   * Calculated Model accuracy score/ r2_score using scikitlearn library. 
+              * Train data accuracy is 0.9282 
+              * Test data accuracy is 0.9302
 
    Workings of this section are available on the jupyter notebook. [Click to access it](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_delay_prediction.ipynb).
