@@ -19,7 +19,6 @@ Details of individual feature:
   * Range bounds of important features:
 
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/feature_description_2.png" alt="Describe1">
-<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Feature_description.png" alt="Describe2">
 
 ### Description of Technology Stack:
   * Python with Pandas, Scipy, Numpy, Matplotlib and TensorFlow
