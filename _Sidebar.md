@@ -1,1 +1,1 @@
-![Home](http://Google.com)
+[Home](http://Google.com)
