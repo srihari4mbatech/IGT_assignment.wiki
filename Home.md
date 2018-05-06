@@ -14,10 +14,10 @@ This data set is available on public domain from
 
 Details of individual feature:
   * Type of each feature:
-<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Feature%20details.png" alt='Feature' width="100" height="400">
+<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Feature%20details.png" alt='Feature'>
   * Range bounds of important features:
 
-<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/feature_description_2.png" alt="Describe1" width="400" height="110">
+<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/feature_description_2.png" alt="Describe1">
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Feature_description.png" alt="Describe2">
 
 ### Description of Technology Stack:
