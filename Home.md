@@ -35,7 +35,11 @@ Details of individual feature:
   Q1. Which carrier performs better?
    * Better performing airline carrier Hawiian Airlines. [Supporting link](https://newsroom.hawaiianairlines.com/releases/hawaiian-airlines-is-most-punctual-airline-in-the-u-s-for-september). 5% of of flights daily average delays are crossing UCL and LCL limits for 2007 and 2008 year calculated. 
    * Worst performing airline carrier is Mesa Airlines. 38% of of flights daily average delays are crossing UCL and LCL limits for 2007 and 2008 year calculated.
-   * I have used x_bar and R control charts methodology for each carrier and measured their percentage of delays crossing UCL and LCL, [Wiki Link of this method] (https://en.wikipedia.org/wiki/X̅_and_R_chart).
-   * I have 25 samples for each day for the period of 2007 and 2008 and used x_bar and R control method to calculate x_bar mean, UCL and LCL values for each carrier.
+   * I have used x_bar and R control charts methodology for each carrier and measured their percentage of delays crossing UCL and LCL, [Wiki Link of this method](https://en.wikipedia.org/wiki/X̅_and_R_chart).
+   * I picked 25 samples for each day for the period of 2007 and 2008 and used x_bar and R control method to calculate x_bar mean, UCL and LCL values for each carrier. 
 
+Bar chart of percentages for all the carriers is
+<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Carrier%20Delay%20percentage_1.png" alt="Carrier Delayed" width="500" height="250">
+
+  Q2. When is the best time of day/day of week/time of year to fly to minimise delays?
    Workings of this section are available on the jupyter notebook [IGT- Q1-Q3](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_Data_Analysis-Updated.ipynb).
