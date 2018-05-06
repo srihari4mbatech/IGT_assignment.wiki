@@ -16,8 +16,8 @@ Details of individual feature:
   * Type of each feature:
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Feature%20details.png" alt='Feature' width="700" height="700">
   * Range bounds of important features:
-<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Carrier_performance.png" alt="Describe1" width="750" height="750">
-<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Carrier_performance.png" alt="Describe2" width="750" height="750">
+<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/feature_description_2.png" alt="Describe1" width="750" height="750">
+<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/feature_description.png" alt="Describe2" width="750" height="750">
 
 ### Description of Technology Stack:
   * Python with Pandas, Scipy, Numpy, Matplotlib and TensorFlow
