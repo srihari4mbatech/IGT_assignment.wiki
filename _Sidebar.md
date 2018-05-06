@@ -4,7 +4,7 @@
   * [Problem and solutions](https://github.com/srihari4mbatech/IGT_assignment/wiki/Details-of-Problems-and-Solutions)
      * [Which Carrier Performs better?](https://github.com/srihari4mbatech/IGT_assignment/wiki/Details-of-Problems-and-Solutions#q1-which-carrier-performs-better)
      * [When is the best time of day/day of week/time of year to fly to minimise delays?]()
-     * [Do older planes suffer more delays?]()
+     * [Do older planes suffer more delays?](https://github.com/srihari4mbatech/IGT_assignment/wiki/Details-of-Problems-and-Solutions#q3-do-older-planes-suffer-more-delays)
      * [Create a model to predict flight delays]()
      * [How well does weather predict plane delays?]()
   * [Jupyter notebook for Q1-Q4](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_Data_Analysis-Updated.ipynb)
