@@ -1,5 +1,5 @@
-### Problems and solutions of assignment:
-  Q1. Which carrier performs better?
+## Problems and solutions of assignment:
+### Q1. Which carrier performs better?
    * Better performing airline carrier Hawiian Airlines. [Supporting link](https://newsroom.hawaiianairlines.com/releases/hawaiian-airlines-is-most-punctual-airline-in-the-u-s-for-september). 5% of of flights daily average delays are crossing UCL and LCL limits for 2007 and 2008 year calculated. 
    * Worst performing airline carrier is Mesa Airlines. 38% of of flights daily average delays are crossing UCL and LCL limits for 2007 and 2008 year calculated.
    * I have used x_bar and R control charts methodology for each carrier and measured their percentage of delays crossing UCL and LCL, [Wiki Link of this method](https://en.wikipedia.org/wiki/X̅_and_R_chart).
