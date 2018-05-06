@@ -31,12 +31,9 @@ Details of individual feature:
 
 
 ***
-### Problems and solutions of attachment:
-
-
-
-
-
-  * Best performing airline carrier [Hawaiian Airlines](https://newsroom.hawaiianairlines.com/releases/hawaiian-airlines-is-most-punctual-airline-in-the-u-s-for-september) with 5% delays crossing more than UCL and LCL of statics calculated. 
+### Problems and solutions of assignment:
+  Q1. Which carrier performs better?
+   * Better performing airline carrier Hawiian Airlines. [Supporting link](https://newsroom.hawaiianairlines.com/releases/hawaiian-airlines-is-most-punctual-airline-in-the-u-s-for-september) with 5% delays crossing more than UCL and LCL of statics calculated.
+   * Worst performing airline carrier is []
 
    Workings of this section are available on the jupyter notebook [IGT- Q1-Q3](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_Data_Analysis-Updated.ipynb).
