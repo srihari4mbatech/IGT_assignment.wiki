@@ -84,8 +84,8 @@ Bar chart of percentages for all the carriers is
 'WeatherDelay','NASDelay','SecurityDelay','LateAircraftDelay','Month','DayOfWeek'. 
 
    **Correlation among features and with target parameter**
+<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Correlation.png" alt='Correlation matrix'>
    * I have used DNNRegressor algorithm from Tensor flow library to prepare a predictive model using machine learning approaches. Using TensorFlow minimises time of removing outliers, scaling of features. 
    * For this regressor I have used optimiser called ProximityAdaGradOptimizer with learning rate as 0.05, l1_regularisation as 0.01. And hidden layers as 10,30,30,30,10.
 
    Workings of this section are available on the jupyter notebook. [Click to access it](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_delay_prediction.ipynb).
-
