@@ -50,7 +50,7 @@ Details of individual feature:
    * I picked 25 samples for each day for the period of 2007 and 2008 and used x_bar and R control method to calculate x_bar mean, UCL and LCL values for each carrier. 
 
 Bar chart of percentages for all the carriers is
-<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Carrier_performance.png" alt="Carrier Delayed" width="750" height="750">
+<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Carrier_performance.png" alt="Carrier Delayed">
 
   Q2. When is the best time of day/day of week/time of year to fly to minimise delays?
    * Best day of travel is Sunday with less chances of Departure delays and Arrival delays.
