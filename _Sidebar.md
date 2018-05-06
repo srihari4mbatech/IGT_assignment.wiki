@@ -1,4 +1,5 @@
 [Home](https://github.com/srihari4mbatech/IGT_assignment/wiki)
+  * [Description of Data](https://github.com/srihari4mbatech/IGT_assignment/wiki)
   * [Details of Technology](https://github.com/srihari4mbatech/IGT_assignment/wiki/Details-of-Technical-stack)
   * [Problem and solutions](https://github.com/srihari4mbatech/IGT_assignment/wiki/Details-of-Problems-and-Solutions)
   * [Jupyter notebook for Q1-Q4](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_Data_Analysis-Updated.ipynb)
