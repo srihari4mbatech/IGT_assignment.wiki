@@ -24,6 +24,7 @@ Details of individual feature:
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Percentage%20of%20cancelled.png" alt="Cancelled Flights">
 
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Percentage%20of%20non_cancelled.png" alt="Non Cancelled Flights">
+
 ### Description of Technology Stack:
   * Python with Pandas, Scipy, Numpy, Matplotlib and TensorFlow
   * Jupyter notebook
@@ -52,4 +53,12 @@ Bar chart of percentages for all the carriers is
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Carrier_performance.png" alt="Carrier Delayed" width="750" height="750">
 
   Q2. When is the best time of day/day of week/time of year to fly to minimise delays?
+   * Best day of travel is Sunday with less chances of Departure delays and Arrival delays.
+
+<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Daily%20Delay%20performance.png" alt="Daily Delayed">
+
+   * Best Month of travel is November to minimise delays.
+
+<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Month_Performance.png" alt="Monthly Delayed">
+
    Workings of this section are available on the jupyter notebook [IGT- Q1-Q3](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_Data_Analysis-Updated.ipynb).
