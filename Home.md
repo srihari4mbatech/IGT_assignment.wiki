@@ -61,4 +61,15 @@ Bar chart of percentages for all the carriers is
 
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Month_Performance.png" alt="Monthly Delayed">
 
-   Workings of this section are available on the jupyter notebook [IGT- Q1-Q3](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_Data_Analysis-Updated.ipynb).
+  Q3. Do older planes suffer more delays?
+    
+   * Used Chi-square test to find do manufacturing year has any dependence on the Departure delays of flights. 
+  
+   * Calculated frequency of flights with Departure Delay and applied Chi-square test. For this test Null hypothesis is "the delay is independent of year of manufacturing'
+   * In this test p value is less than alpha of 0.05, so null hypothesis is rejected. Through this I can confirm Departure delays are not independent of year of manufacturing. So older planes do suffer delays.
+
+   Workings of this section are available on the jupyter notebook. [Click to access it](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_Data_Analysis-Updated.ipynb).
+
+***
+
+
