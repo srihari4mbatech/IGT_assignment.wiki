@@ -7,6 +7,6 @@
      * [Do older planes suffer more delays?](https://github.com/srihari4mbatech/IGT_assignment/wiki/Details-of-Problems-and-Solutions#q3-do-older-planes-suffer-more-delays)
      * [Can you detect cascading failures as delays in one airport create delays in others? Are there critical links in the system?](https://github.com/srihari4mbatech/IGT_assignment/wiki/Details-of-Problems-and-Solutions#q4-can-you-detect-cascading-failures-as-delays-in-one-airport-create-delays-in-others-are-there-critical-links-in-the-system)
      * [Create a model to predict flight delays](https://github.com/srihari4mbatech/IGT_assignment/wiki/Details-of-Problems-and-Solutions#q5-create-a-model-to-predict-flight-delays)
-     * [How well does weather predict plane delays?]()
+     * [How well does weather predict plane delays?](https://github.com/srihari4mbatech/IGT_assignment/wiki/Details-of-Problems-and-Solutions#q6-how-well-does-weather-predict-plane-delays)
   * [Jupyter notebook for Q1-Q4](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_Data_Analysis-Updated.ipynb)
   * [Jupyter notebook for Q5-Q6](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_delay_prediction.ipynb)
