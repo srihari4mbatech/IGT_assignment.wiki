@@ -1,4 +1,4 @@
-## Problems and solutions of assignment:
+# Problems and solutions of assignment:
 ### Q1. Which carrier performs better?
    * Better performing airline carrier Hawiian Airlines. [Supporting link](https://newsroom.hawaiianairlines.com/releases/hawaiian-airlines-is-most-punctual-airline-in-the-u-s-for-september). 5% of of flights daily average delays are crossing UCL and LCL limits for 2007 and 2008 year calculated. 
    * Worst performing airline carrier is Mesa Airlines. 38% of of flights daily average delays are crossing UCL and LCL limits for 2007 and 2008 year calculated.
@@ -8,7 +8,7 @@
 Bar chart of percentages for all the carriers is
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Carrier_performance.png" alt="Carrier Delayed">
 
-  Q2. When is the best time of day/day of week/time of year to fly to minimise delays?
+### Q2. When is the best time of day/day of week/time of year to fly to minimise delays?
    * Best day of travel is Sunday with less chances of Departure delays and Arrival delays.
 
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Daily%20Delay%20performance.png" alt="Daily Delayed">
@@ -17,21 +17,21 @@ Bar chart of percentages for all the carriers is
 
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Month_Performance.png" alt="Monthly Delayed">
 
-  Q3. Do older planes suffer more delays?
+###  Q3. Do older planes suffer more delays?
     
    * Used Chi-square test to find do manufacturing year has any dependence on the Departure delays of flights. 
   
    * Calculated frequency of flights with Departure Delay and applied Chi-square test. For this test Null hypothesis is "the delay is independent of year of manufacturing'
    * In this test p value is less than alpha of 0.05, so null hypothesis is rejected. Through this I can confirm Departure delays are not independent of year of manufacturing. So older planes do suffer delays.
 
-  Q4. Can you detect cascading failures as delays in one airport create delays in others? Are there critical links in the system?
+### Q4. Can you detect cascading failures as delays in one airport create delays in others? Are there critical links in the system?
 
    * Through preparing links of travel from one airport to another airport and using mcmc approach we can answer this. But w.r.to availability of time I am attempting other questions.
 
    Workings of this section are available on the jupyter notebook. [Click to access it](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_Data_Analysis-Updated.ipynb).
 
 ***
-  Q5. Create a model to predict flight delays?
+### Q5. Create a model to predict flight delays?
 
    * We have to prepare two models one to predict Departure Delay and Arrival Delay. And these models will depend on models build for predicting Carrier Delay, Weather delay, NAS Delay, Security Delay and Late AirCraft Delay. However, I would like to pick one prediction problem, i.e, predicting departure delay and start working as proof of Concept.
    
@@ -66,7 +66,7 @@ Bar chart of percentages for all the carriers is
 
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Test_train_results.png">
 
-   Q6. How well does weather predict plane delays?
+### Q6. How well does weather predict plane delays?
 
     * The correlation coefficient between weather delay and Departure delay is ~ 0.276. Which is third highly correlated     
       parameter with Departure Delay. However, I have generated random data for WeatherDelay, to check do predicted delay 
