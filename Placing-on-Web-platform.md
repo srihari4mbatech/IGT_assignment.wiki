@@ -7,6 +7,6 @@ Methodology:
    * Model uses this information and predicts delay value and sends to web platform.
 
    **DataFlow Diagram**
-<img src="" alt="">
+<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Dataflow_preduction.png" alt="DataFlow Diagram">
 
 Looking forward to your inputs
