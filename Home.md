@@ -40,7 +40,14 @@ Details of individual feature:
   * Download files for 2008 & 2007 to hard disk of virtual machine of data labs: 
      Used bash command "Wget" to load data to local hard disk.
   * Load data of 2007 & 2008 to Pandas Dataframe.
-  * Analyse with charts using matplotlib
+  * Clean the data and prepare to required level of granularity.
+  * Analyse with charts and analytical functions using matplotlib and pandas.
+  * Prepare descriptive analysis of the data.
+  * Identify target and more important parameters.
+  * Prepare data for model ready.
+  * Build model and evaluate it.
+  * Predict and present the output.
+  * Deploy the model and check the performance on various parameters.
 
 ***
 
