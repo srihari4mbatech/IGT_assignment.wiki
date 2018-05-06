@@ -9,9 +9,10 @@ _Have you ever been stuck in an airport because your flight was delayed or cance
 ### Description of Data:
 Flight arrival, departure timings of US commercial Airlines for 2008 and 2007 have been used in this analysis. This data contains 19 Airline carriers information.
 
-This data set is available for public download from 
+This data set is available on public domain from 
 [web page](http://stat-computing.org/dataexpo/2009/the-data.html). Size of total data is around 1.1GB for 2007 and 2008 and number of features in the dataset are 29.
 
+Details of individual feature:
 
 ### Description of Technology Stack:
   * Python with Pandas, Scipy, Numpy, Matplotlib and TensorFlow
@@ -30,12 +31,12 @@ This data set is available for public download from
 
 
 ***
+### Problems and solutions of attachment:
 
 
 
 
 
+  * Best performing airline carrier [Hawaiian Airlines](https://newsroom.hawaiianairlines.com/releases/hawaiian-airlines-is-most-punctual-airline-in-the-u-s-for-september) with 5% delays crossing more than UCL and LCL of statics calculated. 
 
-  * Best performing airline carrier [Hawaiian Airlines](https://newsroom.hawaiianairlines.com/releases/hawaiian-airlines-is-most-punctual-airline-in-the-u-s-for-september) with 5% delays crossing more than UCL and LCL of statics calculated.
-
-Workings of this section are available on the jupyter notebook [IGT- Q1-Q3](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_Data_Analysis-Updated.ipynb).
+   Workings of this section are available on the jupyter notebook [IGT- Q1-Q3](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_Data_Analysis-Updated.ipynb).
