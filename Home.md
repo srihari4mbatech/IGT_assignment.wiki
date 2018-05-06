@@ -19,7 +19,11 @@ Details of individual feature:
   * Range bounds of important features:
 
 <img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/feature_description_2.png" alt="Describe1">
+  * Percentage of Cancelled and non cancelled stare for each carrier:
 
+<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/feature_description_2.png" alt="Describe1">
+
+<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/Pictures/Percentage%20of%20non_cancelled.png" alt="Describe1">
 ### Description of Technology Stack:
   * Python with Pandas, Scipy, Numpy, Matplotlib and TensorFlow
   * Jupyter notebook
