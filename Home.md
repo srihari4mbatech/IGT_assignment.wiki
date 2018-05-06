@@ -2,7 +2,7 @@
 
 _Have you ever been stuck in an airport because your flight was delayed or cancelled and wondered if you could have predicted it if you'd had more data?_
 
-<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/delayed-flight-compensation-741863.jpg" alt="Flight Delayed" width="500" height="250">
+<img src="https://github.com/srihari4mbatech/IGT_assignment/blob/master/delayed-flight-compensation-741863.jpg" alt="Flight Delayed" width="200" height="400">
 
 **With this model we can predict flight delays with an accuracy of 92% with required data**
 ***
