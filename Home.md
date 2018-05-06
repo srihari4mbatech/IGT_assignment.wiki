@@ -68,8 +68,24 @@ Bar chart of percentages for all the carriers is
    * Calculated frequency of flights with Departure Delay and applied Chi-square test. For this test Null hypothesis is "the delay is independent of year of manufacturing'
    * In this test p value is less than alpha of 0.05, so null hypothesis is rejected. Through this I can confirm Departure delays are not independent of year of manufacturing. So older planes do suffer delays.
 
+  Q4. Can you detect cascading failures as delays in one airport create delays in others? Are there critical links in the system?
+
+   * Through preparing links of travel from one airport to another airport and using mcmc approach we can answer this. But w.r.to availability of time I am attempting other questions.
+
    Workings of this section are available on the jupyter notebook. [Click to access it](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_Data_Analysis-Updated.ipynb).
 
 ***
+  Q5. Create a model to predict flight delays?
+   * We have to prepare two models one to predict Departure Delay and Arrival Delay. And these models will depend on models build for predicting Carrier Delay, Weather delay, NAS Delay, Security Delay and Late AirCraft Delay. However, I would like to pick one prediction problem, i.e, predicting departure delay and start working as proof of Concept.
+   
+   * Since we have target parameter its a supervised ML problem and target parameter is continuous numerical value, this belongs to regression problem.
 
+   * I have considered limited features, without running any feature importance checking algorithm (like Decision Trees and random forest Algorithms) as POC of model 'CRSDepTime','CRSArrTime','UniqueCarrier','AirTime','Diverted','CarrierDelay',
+'WeatherDelay','NASDelay','SecurityDelay','LateAircraftDelay','Month','DayOfWeek'. 
+
+   **Correlation among features and with target parameter**
+   * I have used DNNRegressor algorithm from Tensor flow library to prepare a predictive model using machine learning approaches. Using TensorFlow minimises time of removing outliers, scaling of features. 
+   * For this regressor I have used optimiser called ProximityAdaGradOptimizer with learning rate as 0.05, l1_regularisation as 0.01. And hidden layers as 10,30,30,30,10.
+
+   Workings of this section are available on the jupyter notebook. [Click to access it](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_delay_prediction.ipynb).
 
