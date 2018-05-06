@@ -33,7 +33,9 @@ Details of individual feature:
 ***
 ### Problems and solutions of assignment:
   Q1. Which carrier performs better?
-   * Better performing airline carrier Hawiian Airlines. [Supporting link](https://newsroom.hawaiianairlines.com/releases/hawaiian-airlines-is-most-punctual-airline-in-the-u-s-for-september). 5% of of flights crossing UCL and LCL limits is crossing more than UCL and LCL of statics calculated.
-   * Worst performing airline carrier is Mesa Airlines. 38% of flights delays are crossing more than UCL and LCL of statistics calculated.
+   * Better performing airline carrier Hawiian Airlines. [Supporting link](https://newsroom.hawaiianairlines.com/releases/hawaiian-airlines-is-most-punctual-airline-in-the-u-s-for-september). 5% of of flights daily average delays are crossing UCL and LCL limits for 2007 and 2008 year calculated. 
+   * Worst performing airline carrier is Mesa Airlines. 38% of of flights daily average delays are crossing UCL and LCL limits for 2007 and 2008 year calculated.
+   * I have used x_bar and R control charts methodology for each carrier and measured their percentage of delays crossing UCL and LCL, [Wiki Link of this method] (https://en.wikipedia.org/wiki/X̅_and_R_chart).
+   * I have 25 samples for each day for the period of 2007 and 2008 and used x_bar and R control method to calculate x_bar mean, UCL and LCL values for each carrier.
 
    Workings of this section are available on the jupyter notebook [IGT- Q1-Q3](https://github.com/srihari4mbatech/IGT_assignment/blob/master/IGT_Data_Analysis-Updated.ipynb).
